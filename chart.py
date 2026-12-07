@@ -11,6 +11,9 @@ coal_cost = [mw * COAL / 1e5 for mw in coal_mw]
 backup_cost = [mw * BACKUP / 1e5 for mw in backup_mw]
 
 fig, ax = plt.subplots(figsize=(6.4, 4))
+light = "#e1e9ddff"
+fig.patch.set_facecolor(light)
+ax.set_facecolor(light)
 ax.bar(labels, coal_cost, color="#1f77b4", label="Coal at Rs 4,500/MWh")
 ax.bar(labels, backup_cost, bottom=coal_cost, color="#d62728", label="Backup at Rs 8,000/MWh")
 
